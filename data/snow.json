@@ -1,0 +1,1 @@
+{"date": "2027-01-02", "cols": 397, "rows": 391, "west": -121.70833333332813, "north": 40.20833333333174, "cell": 0.008333333333333, "nodata": -9999, "file": "snow.png", "units": "mm", "fresh": true, "stats": {"depth": {"max": 3176, "covered": 0.621}, "swe": {"max": 767, "covered": 0.621}}, "source": "NOAA NOHRSC SNODAS via NSIDC (G02158)"}
